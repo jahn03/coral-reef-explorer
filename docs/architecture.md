@@ -1,32 +1,100 @@
 # Coral Reef Explorer Architecture
 
-## Purpose
+## Project Overview
 
-An interactive world map for exploring coral reefs.
+Coral Reef Explorer is an interactive web application that allows users to explore coral reefs around the world through an interactive map.
 
-## Stack
+The application combines geographic visualization, environmental data, species information, and AI-powered explanations.
 
-Frontend:
+---
+
+# Technology Stack
+
+## Frontend
 
 - React
 - TypeScript
+- Vite
 - Tailwind CSS
+- React Leaflet
+- Axios
 
-Backend:
+Purpose:
+Creates the interactive user interface and map experience.
 
+---
+
+## Backend
+
+- Node.js
 - Express
 - TypeScript
 
-Database:
+Purpose:
+Provides APIs for retrieving reef information and communicating with external services.
+
+---
+
+## Database
 
 - PostgreSQL
-- Prisma
+- Prisma ORM
+
+Purpose:
+Stores reef information, species, threats, restoration projects, and historical events.
+
+---
+
+# System Architecture
+
+User
+
+↓
+
+React Frontend
+
+↓
+
+Express REST API
+
+↓
+
+PostgreSQL Database
 
 External APIs:
 
-- NOAA
-- GBIF
+- NOAA Coral Reef Watch
+- GBIF Species Data
+- Image APIs
 
-AI:
+---
 
-- OpenAI API
+# Main Features
+
+## Interactive Map
+
+Users can:
+
+- Explore reefs worldwide
+- Click reef locations
+- View reef information
+
+## Reef Profiles
+
+Each reef displays:
+
+- Location
+- Species
+- Health status
+- Threats
+- Bleaching history
+- Restoration projects
+
+## AI Assistant
+
+Users can ask questions about:
+
+- Reef health
+- Conservation
+- Species
+- Climate impacts

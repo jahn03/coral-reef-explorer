@@ -1,22 +1,67 @@
-# Pages
+# Coral Reef Explorer Wireframes
 
-## Home
+# Home Page
 
-Components:
++--------------------------------+
 
-- Navbar
-- Hero
-- World Map
-- Featured Reefs
+Navbar
 
-## Reef Details
++--------------------------------+
 
-Components:
+Hero Section
 
-- Reef Header
-- Location Map
-- Species List
-- Health Chart
-- Threats
-- Restoration Projects
-- AI Assistant
+"Explore the World's Coral Reefs"
+
++--------------------------------+
+
+Interactive World Map
+
++--------------------------------+
+
+Featured Reefs
+
++--------------------------------+
+
+# Reef Details Page
+
++--------------------------------+
+
+Reef Image
+
+Reef Name
+
+Country
+
++--------------------------------+
+
+Map Location
+
++--------------------------------+
+
+Species
+
+Corals:
+
+- Species 1
+- Species 2
+
+Fish:
+
+- Species 1
+- Species 2
+
++--------------------------------+
+
+Health Timeline
+
++--------------------------------+
+
+Threats
+
++--------------------------------+
+
+Restoration Projects
+
++--------------------------------+
+
+AI Reef Assistant
